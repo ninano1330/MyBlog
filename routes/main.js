@@ -5,6 +5,8 @@ const Post = require('../models/Post');
 const asyncHandler = require('express-async-handler');
 
 router.get(["/", "/home"], asyncHandler(async(req, res) => {
+    console.log('hi');
+
     const locals = {
         title: "Home"
     };
